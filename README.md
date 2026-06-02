@@ -7,7 +7,7 @@
    * Ruby 四! Let’s make “Ruby ded” a dead joke itself of the past ([🔗*message in Ruby Discord*](https://ptb.discord.com/channels/518658712081268738/961143805694849044/1147496087259725897)). 🎉
 2. **🔤 English** (inconsistent spelling *and* [New Yorker umlauts](https://www.newyorker.com/culture/culture-desk/the-curse-of-the-diaeresis) 😁)
 3. **🀄 Mandarin Chinese** (language attrition… I went from native to just a beginner. 😓)
-4. **🔣 C** (In this world, you have two options: Evolve to Crab, or Return to Assemble. 🐵)
+4. **🔣 C**, or **C++** if more practical (In this world, you have two options: Evolve to Crablang, or Return to Assemble. 🐵)
 5. **☕ Java** (It’s got both a compiler and a VM interpreter… 🤨)
 
 <details><summary>[expand/collapse the rest of the About Me]</summary>
